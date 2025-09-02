@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/atomiq-contracts/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/atomiq-contracts/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/atomiq-core/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/atomiq-core/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/atomiq-jms-ems/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/atomiq-jms-ems/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/atomiq-kafka-test/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/atomiq-kafka-test/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/atomiq-mongo-embed/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/atomiq-mongo-embed/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/atomiq-restfake/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/atomiq-restfake/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/atomiq-sql-h2/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/atomiq-sql-h2/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+  </component>
+</project>
